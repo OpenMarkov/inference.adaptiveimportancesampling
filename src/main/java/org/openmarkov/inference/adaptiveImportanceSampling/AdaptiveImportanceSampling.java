@@ -5,11 +5,10 @@
  */
 package org.openmarkov.inference.adaptiveImportanceSampling;
 
-import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 
 import org.openmarkov.core.exception.IncompatibleEvidenceException;
-import org.openmarkov.core.exception.NotEnoughMemoryException;
 import org.openmarkov.core.exception.NotEvaluableNetworkException;
 import org.openmarkov.core.exception.UnexpectedInferenceException;
 import org.openmarkov.core.inference.InferenceAlgorithm;
@@ -35,8 +34,7 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
 
     @Override
     public HashMap<Variable, Potential> getOptimizedPolicies ()
-        throws NotEnoughMemoryException,
-        IncompatibleEvidenceException,
+        throws IncompatibleEvidenceException,
         UnexpectedInferenceException
     {
         // TODO Auto-generated method stub
@@ -45,8 +43,7 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
 
     @Override
     public TablePotential getGlobalUtility ()
-        throws NotEnoughMemoryException,
-        IncompatibleEvidenceException,
+        throws IncompatibleEvidenceException,
         UnexpectedInferenceException
     {
         // TODO Auto-generated method stub
@@ -55,8 +52,7 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
 
     @Override
     public HashMap<Variable, TablePotential> getProbsAndUtilities ()
-        throws NotEnoughMemoryException,
-        IncompatibleEvidenceException,
+        throws IncompatibleEvidenceException,
         UnexpectedInferenceException
     {
         // TODO Auto-generated method stub
@@ -64,9 +60,8 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
     }
 
     @Override
-    public HashMap<Variable, TablePotential> getProbsAndUtilities (ArrayList<Variable> variablesOfInterest)
-        throws NotEnoughMemoryException,
-        IncompatibleEvidenceException,
+    public HashMap<Variable, TablePotential> getProbsAndUtilities (List<Variable> variablesOfInterest)
+        throws IncompatibleEvidenceException,
         UnexpectedInferenceException
     {
         // TODO Auto-generated method stub
@@ -74,9 +69,8 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
     }
 
     @Override
-    public TablePotential getJointProbability (ArrayList<Variable> variables)
-        throws NotEnoughMemoryException,
-        IncompatibleEvidenceException,
+    public TablePotential getJointProbability (List<Variable> variables)
+        throws IncompatibleEvidenceException,
         UnexpectedInferenceException
     {
         // TODO Auto-generated method stub
