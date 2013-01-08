@@ -33,15 +33,6 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
     }
 
     @Override
-    public HashMap<Variable, Potential> getOptimizedPolicies ()
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
     public TablePotential getGlobalUtility ()
         throws IncompatibleEvidenceException,
         UnexpectedInferenceException
@@ -70,6 +61,24 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
 
     @Override
     public TablePotential getJointProbability (List<Variable> variables)
+        throws IncompatibleEvidenceException,
+        UnexpectedInferenceException
+    {
+        // TODO Auto-generated method stub
+        return null;
+    }
+
+    @Override
+    public Potential getOptimizedPolicy (Variable decisionVariable)
+        throws IncompatibleEvidenceException,
+        UnexpectedInferenceException
+    {
+        // TODO Auto-generated method stub
+        return null;
+    }
+
+    @Override
+    public Potential getExpectedUtilities (Variable decisionVariable)
         throws IncompatibleEvidenceException,
         UnexpectedInferenceException
     {
