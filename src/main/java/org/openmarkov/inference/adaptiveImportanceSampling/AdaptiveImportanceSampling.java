@@ -14,7 +14,6 @@ import org.openmarkov.core.exception.UnexpectedInferenceException;
 import org.openmarkov.core.inference.InferenceAlgorithm;
 import org.openmarkov.core.model.network.ProbNet;
 import org.openmarkov.core.model.network.Variable;
-import org.openmarkov.core.model.network.potential.Intervention;
 import org.openmarkov.core.model.network.potential.Potential;
 import org.openmarkov.core.model.network.potential.TablePotential;
 
@@ -31,11 +30,6 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
     {
         // TODO Auto-generated method stub
         return false;
-    }
-
-    @Override
-    public Intervention getOptimalStrategy() throws IncompatibleEvidenceException, UnexpectedInferenceException {
-        return null;
     }
 
     @Override
