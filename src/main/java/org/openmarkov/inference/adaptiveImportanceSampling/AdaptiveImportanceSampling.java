@@ -14,9 +14,11 @@ import org.openmarkov.core.exception.UnexpectedInferenceException;
 import org.openmarkov.core.inference.InferenceAlgorithm;
 import org.openmarkov.core.model.network.ProbNet;
 import org.openmarkov.core.model.network.Variable;
-import org.openmarkov.core.model.network.potential.Intervention;
+import org.openmarkov.core.model.network.constraint.PNConstraint;
+import org.openmarkov.core.model.network.potential.StrategyTree;
 import org.openmarkov.core.model.network.potential.Potential;
 import org.openmarkov.core.model.network.potential.TablePotential;
+import org.openmarkov.core.model.network.type.NetworkType;
 
 public class AdaptiveImportanceSampling extends InferenceAlgorithm
 {
@@ -26,69 +28,11 @@ public class AdaptiveImportanceSampling extends InferenceAlgorithm
         super (probNet);
     }
 
-    @Override
-    public boolean isEvaluable (ProbNet probNet)
-    {
-        // TODO Auto-generated method stub
-        return false;
-    }
-
-    @Override
-    public Intervention getOptimalStrategy() throws IncompatibleEvidenceException, UnexpectedInferenceException {
+    @Override protected List<NetworkType> getPossibleNetworkTypes() {
         return null;
     }
 
-    @Override
-    public TablePotential getGlobalUtility ()
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    public HashMap<Variable, TablePotential> getProbsAndUtilities ()
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    public HashMap<Variable, TablePotential> getProbsAndUtilities (List<Variable> variablesOfInterest)
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    public TablePotential getJointProbability (List<Variable> variables)
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    public Potential getOptimizedPolicy (Variable decisionVariable)
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
-        return null;
-    }
-
-    @Override
-    public Potential getExpectedUtilities (Variable decisionVariable)
-        throws IncompatibleEvidenceException,
-        UnexpectedInferenceException
-    {
-        // TODO Auto-generated method stub
+    @Override protected List<PNConstraint> getAdditionalConstraints() {
         return null;
     }
 }
