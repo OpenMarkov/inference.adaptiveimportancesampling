@@ -11,11 +11,8 @@ import org.openmarkov.core.exception.NotEvaluableNetworkException;
 import org.openmarkov.core.inference.InferenceAlgorithm;
 import org.openmarkov.core.model.network.ProbNet;
 
-public class AdaptiveImportanceSamplingTests
-{
-    public InferenceAlgorithm buildInferenceAlgorithm (ProbNet probNet)
-        throws NotEvaluableNetworkException
-    {
-        return new AdaptiveImportanceSampling (probNet);
-    }
+public class AdaptiveImportanceSamplingTests {
+	public InferenceAlgorithm buildInferenceAlgorithm(ProbNet probNet) throws NotEvaluableNetworkException {
+		return new AdaptiveImportanceSampling(probNet);
+	}
 }
